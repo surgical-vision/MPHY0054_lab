@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>cw2q7</name>
+  <version>0.0.0</version>
+  <description>ROS 2 Humble coursework 2 question 7 (converted from cw3q5).</description>
+  <maintainer email="kpach@todo.todo">kpach</maintainer>
+  <license>TODO</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>ament_index_python</depend>
+  <depend>controller_manager</depend>
+  <depend>cw2q4</depend>
+  <depend>gazebo_ros</depend>
+  <depend>iiwa_ros2_gazebo</depend>
+  <depend>python3-matplotlib</depend>
+  <depend>python3-numpy</depend>
+  <depend>rclpy</depend>
+  <depend>robot_state_publisher</depend>
+  <depend>rviz2</depend>
+  <depend>sensor_msgs</depend>
+  <depend>tf2_ros</depend>
+  <depend>trajectory_msgs</depend>
+  <depend>xacro</depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+  <exec_depend>gazebo_ros2_control</exec_depend>
+  <exec_depend>joint_state_broadcaster</exec_depend>
+  <exec_depend>joint_trajectory_controller</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>rosbag2_py</exec_depend>
+  <exec_depend>rosidl_runtime_py</exec_depend>
+  <exec_depend>python3-pykdl</exec_depend>
+</package>
